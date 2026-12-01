@@ -2,9 +2,9 @@
 
 **Oto servis işletmeleri için web tabanlı ERP.** Araç kabulünden faturaya, stoktan cari hesaba kadar bir servisin günlük işini tek ekranda toplar.
 
-Ankara'da faaliyet gösteren bir oto servis işletmesi için iki kişilik bir ekip tarafından geliştirildi. Eylül 2026'dan beri **işletmede her gün aktif olarak kullanılıyor.** İşletmenin eski Access tabanlı masaüstü programının yerini aldı.
+Ankara'da faaliyet gösteren bir oto servis işletmesi için geliştirildi. Eylül 2026'dan beri **işletmede her gün aktif olarak kullanılıyor.** İşletmenin eski Access tabanlı masaüstü programının yerini aldı.
 
-> 🇬🇧 **In English:** A full-stack ERP for auto repair shops (vehicle intake, work orders, inventory, accounts receivable/payable, invoicing, 30+ reports). Built for a real client by a two-person team in ~3 weeks and in daily production use since September 2026, replacing a legacy MS Access system. Stack: Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL · Auth.js · Vercel.
+> 🇬🇧 **In English:** A full-stack ERP for auto repair shops (vehicle intake, work orders, inventory, accounts receivable/payable, invoicing, 30+ reports). Built for a real client in ~3 weeks and in daily production use since September 2026, replacing a legacy MS Access system. Stack: Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL · Auth.js · Vercel.
 
 ![Ana sayfa](docs/ekran/01-ana-sayfa.png)
 
@@ -14,7 +14,7 @@ Ankara'da faaliyet gösteren bir oto servis işletmesi için iki kişilik bir ek
 
 | | |
 |---|---|
-| ⏱️ **Süre** | 3 hafta (ilk commit → canlıya alma), iki kişilik ekip |
+| ⏱️ **Süre** | 3 hafta (ilk commit → canlıya alma) |
 | 🏭 **Durum** | Gerçek müşteride canlı kullanımda |
 | 🗄️ **Veri modeli** | 41 tablo, 37 migration |
 | 📊 **Raporlar** | 30+ rapor (kârlılık, KDV, yaşlandırma, ölü stok, gün sonu…) |
@@ -85,7 +85,7 @@ Seed, `SEED_ADMIN_SIFRE` ortam değişkeniyle bir yönetici kullanıcısı oluş
 
 ## Geliştirici
 
-İki kişilik ekip. Bu depo **İsmet Güler**'in portfolyosudur (Erciyes Üniversitesi Bilgisayar Mühendisliği).
+Bu depo **İsmet Güler**'in portfolyosudur (Erciyes Üniversitesi Bilgisayar Mühendisliği).
 [GitHub](https://github.com/IsmetGuler) · [LinkedIn](https://www.linkedin.com/in/ismet-g%C3%BCler-0b7ba8351) · [Portfolyo](https://ismetguler.github.io)
 
 ---
