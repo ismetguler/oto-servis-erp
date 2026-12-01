@@ -28,7 +28,7 @@ import { cn } from "@/lib/utils"
  * YAZILMAZ — sepet tarayıcıda tutulur, "Satışı Tamamla" tek transaction'da
  * hem evrakı keser hem tahsilatı yazar (bkz. `evrak/hizli-satis/actions.ts`).
  *
- * Cari seçimi ZORUNLU DEĞİL (PROMPTLAR.md 9.3) — boş bırakılırsa sunucu
+ * Cari seçimi ZORUNLU DEĞİL (gereksinim 9.3) — boş bırakılırsa sunucu
  * tarafı sabit "Perakende Müşteri" carisini kullanır.
  */
 
