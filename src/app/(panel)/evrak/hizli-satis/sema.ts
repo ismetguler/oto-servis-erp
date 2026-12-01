@@ -62,7 +62,7 @@ const metin = (max: number) =>
 
 /**
  * `cariId` BOŞ bırakılabilir — perakende müşteri için cari seçimi zorunlu
- * değil (PROMPTLAR.md 9.3). Boşsa sunucu tarafı sabit "Perakende Müşteri"
+ * değil (gereksinim 9.3). Boşsa sunucu tarafı sabit "Perakende Müşteri"
  * carisini kullanır (`veri.ts` → `perakendeMusteriIdGetir`).
  */
 export const hizliSatisSemasi = z
