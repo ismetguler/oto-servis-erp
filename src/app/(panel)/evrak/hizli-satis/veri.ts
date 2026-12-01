@@ -17,7 +17,7 @@ export type { BulunanParca } from "@/app/(panel)/servis/parca-cikis/veri"
 const PERAKENDE_MUSTERI_KODU = "PERAKENDE"
 
 /**
- * Perakende satışta cari seçimi zorunlu değil (PROMPTLAR.md 9.3). Cari
+ * Perakende satışta cari seçimi zorunlu değil (gereksinim 9.3). Cari
  * seçilmezse satış bu sabit "Perakende Müşteri" carisine yazılır — Evrak/
  * Tahsilat/CariHareket şemalarının hepsi `cariId` zorunlu tuttuğu için ayrı
  * bir "cariId NULL" yolu açmak yerine (çok daha büyük bir şema/rapor
