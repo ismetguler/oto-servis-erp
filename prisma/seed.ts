@@ -29,7 +29,10 @@ const prisma = new PrismaClient({
 })
 
 const YONETICI_KOD = process.env.SEED_ADMIN_KOD ?? "admin"
-const YONETICI_SIFRE = process.env.SEED_ADMIN_SIFRE ?? "Servis2026!"
+const YONETICI_SIFRE = process.env.SEED_ADMIN_SIFRE
+if (!YONETICI_SIFRE) {
+  throw new Error("SEED_ADMIN_SIFRE ortam değişkeni tanımlı olmalı (ilk yönetici şifresi).")
+}
 
 const MARKALAR = [
   "AUDI", "BMW", "CHEVROLET", "CITROEN", "CUPRA", "DACIA", "DS", "FIAT",
