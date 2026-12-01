@@ -8,8 +8,8 @@ import JsBarcode from "jsbarcode"
  * tablosunu elle yazmak riskli — yanlış bir bit deseni etikette gözle
  * ayırt edilemez ama el okuyucusuyla hiç okunmaz. Bu yüzden bilinçli
  * olarak küçük, bağımlılığı olmayan `jsbarcode` kütüphanesi kullanılıyor
- * (PROMPTLAR.md'deki "kütüphane kurma" kuralından burada sapıldı, gerekçe
- * HAFIZA.md'de). CODE128 seçildi çünkü stok barkodu/kodu serbest metin
+ * (normalde dış kütüphane eklemiyoruz, burada bilerek istisna yapıldı).
+ * CODE128 seçildi çünkü stok barkodu/kodu serbest metin
  * olabiliyor (harf+rakam+sembol), Code39'un aksine küçük harfi de kodlar.
  */
 export function BarkodSvg({ deger, yukseklik = 40 }: { deger: string; yukseklik?: number }) {
